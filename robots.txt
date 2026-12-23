@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiangchao13-ops.github.io/sitemap.xml
